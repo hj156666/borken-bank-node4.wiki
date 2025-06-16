@@ -11,5 +11,6 @@ Datensicherheit: Excel-Dateien sind anfällig für Manipulationen und versehentl
 Datenintegrität: In Excel gibt es keine festen Regeln zur Gewährleistung der Datenkonsistenz. Datenbanken bieten Funktionen wie eindeutige Schlüssel, Beziehungen und Validierungen, um Fehler zu vermeiden.
 
 Automatisierung und Skalierbarkeit: Während Excel für einfache Analysen und Berechnungen geeignet ist, sind Datenbanken besser für automatisierte Prozesse und Skalierung ausgelegt.
-https://teams.microsoft.com/l/message/19:f22b8482b7ed4fb2a790a6280772d903@thread.v2/1750054374207?context=%7B%22contextType%22%3A%22chat%22%7D
+![image](https://github.com/user-attachments/assets/d5d9905c-e9da-4714-a3b2-5c9840e95d8c)
+
 
